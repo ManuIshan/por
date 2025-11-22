@@ -6,28 +6,28 @@ function Workhero() {
   const slides = [
     {
       type: "image",
-      src: "/public/Screenshot 2025-09-27 222854.png",
+      src: "/Screenshot 2025-09-27 222854.png",
       title: "Artlst",
       tags: ["Landing Page", "Editorial"],
       desc: "Artist Landing page where users can see editorial writers and different editorial sections."
     },
       {
       type: "image",
-      src: "/public/Screenshot 2025-09-27 222914.png",
-      title: "Artlst",
+      src: "/Screenshot 2025-09-27 222914.png",
+      title: "Artlstt",
       tags: ["Landing Page", "Editorial"],
       desc: "Artist Landing page where users can see editorial writers and different editorial sections."
     },
     {
       type: "image",
-      src: "/public/Screenshot 2025-10-26 210506.png",
+      src: "/Screenshot 2025-10-26 210506.png",
       title: "STYLRA",
       tags: ["E-commerce", "Products"],
       desc: "An Ecommerce web where users can buy their products, designed with a smooth UI."
     },
     {
       type: "image",
-      src: "public/Screenshot 2025-10-26 210648.png",
+      src: "/Screenshot 2025-10-26 210648.png",
       title: "STYLRA",
       tags: ["E-commerce", "Products"],
       desc: "An Ecommerce web where users can buy their products, designed with a smooth UI."
