@@ -8,7 +8,7 @@ function Footer() {
 
       <div className="footer-left">
         <img
-          src="/public/myphoto.jpeg"
+          src="public/myphoto.jpeg"
           alt="Profile"
           className="footer-img"
         />
