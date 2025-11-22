@@ -1,0 +1,116 @@
+.down-wrapper {
+  width: 100%;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.down-wrapper.show {
+  opacity: 1;
+  transform: translateY(0px);
+}
+
+.down-card {
+  width: 100%;
+  max-width: 950px;
+  background: linear-gradient(
+    135deg,
+    #000000 20%,
+    #001a48 50%,
+    #002a7a 70%,
+    #000000 90%
+  );
+  padding: 40px 30px;
+  border-radius: 30px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="light"] .down-card {
+  background: linear-gradient(
+    135deg,
+    #ffffff 20%,
+    #e7f1ff 50%,
+    #b2ccf6 70%,
+    #ffffff 90%
+  );  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.12);
+}
+
+[data-theme="light"] .down-title {
+  color: #000 !important;
+}
+
+[data-theme="light"] .down-sub {
+  color: #444 !important;
+}
+
+[data-theme="light"] .cv-btn {
+  background: rgba(0, 0, 0, 0.05);
+  color: #000;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="light"] .cv-btn:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.down-title {
+  font-size: 50px;
+  font-weight: 400;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.down-title span {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+}
+
+.down-sub {
+  font-size: 20px;
+  color: #cfcfcf;
+  max-width: 650px;
+  margin: 0 auto 40px;
+}
+
+.down-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.collab-btn,
+.cv-btn {
+  padding: 14px 32px;
+  font-size: 18px;
+  border-radius: 14px;
+  border: 1px solid black;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+  text-decoration: none;
+backdrop-filter: blur(20px);
+background-color: black;
+color: white;
+}
+
+.collab-btn {
+  background: blue;
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  .down-title {
+    font-size: 38px;
+  }
+
+  .down-sub {
+    font-size: 16px;
+  }
+}
